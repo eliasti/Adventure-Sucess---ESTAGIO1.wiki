@@ -23,7 +23,7 @@ Garoto, objetos.
 Garoto
 
 ## **Inimigos:** 
-Distrações cotidianas.
+Distrações cotidianas (Objetos).
 
 ## **Interação e Controles:**
 Pegar as moedas e passar nas provas do quizz 
