@@ -8,10 +8,10 @@ Adventure Sucess.
 Adolescentes.
 
 ## **Objetivo Geral:**
-Através de um quiz, o jogador terá o objetivo de conseguir uma grande pontuação para chegar ao sucesso do jogo, mostrando suas habilidades em atividades aprendidas ao longo de sua vida.
+Testar o conhecimento em diversas áreas de aprendizagem de uma maneira mais divertida.
 
 ## **Objetivo Específico:**
-Testar o conhecimento em diversas áreas de aprendizagem de uma maneira mais divertida.
+Através de um quiz, o jogador terá o objetivo de conseguir uma grande pontuação para chegar ao sucesso do jogo, mostrando suas habilidades em atividades aprendidas ao longo de sua vida.
 
 ## **Enredo:**
 Em um mundo repleto de aventura, um garoto passa por uma série de desafios em meio ao seu cotidiano, através de um quizz, na qual deve tentar não entrar em meio aos males que o desvia a atenção. O principal objetivo é conseguir uma boa pontuação, para ter sucesso em sua aventura.
