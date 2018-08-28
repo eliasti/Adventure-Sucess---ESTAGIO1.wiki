@@ -16,9 +16,12 @@ Testar o conhecimento em diversas áreas de aprendizagem de uma maneira mais div
 ## **Enredo:**
 Em um mundo repleto de aventura, um garoto passa por uma série de desafios em meio ao seu cotidiano, através de um quizz, na qual deve tentar não entrar em meio aos males que o desvia a atenção. O principal objetivo é conseguir uma boa pontuação, para ter sucesso em sua aventura.
 
-## **Personagem:** 
-Garoto.
+## **Personagens:** 
+Garoto, objetos.
  
+## **Personagem Principal:**
+Garoto
+
 ## **Inimigos:** 
 Distrações cotidianas.
 
