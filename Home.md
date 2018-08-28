@@ -51,4 +51,5 @@ Se pegar 4 distrações cotidianas, GAME OVER!
 
 ## **Final do Jogo:**
 
-Finaliza com sucesso obtendo uma boa pontuação nos quizz e na quantidade de moedas que pegou no caminho.
+Finaliza com sucesso obtendo uma boa pontuação nos quizz e na quantidade de moedas que pegou no caminho,
+Finaliza com Game Over, se perder as 4 vidas.
