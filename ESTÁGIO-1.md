@@ -14,7 +14,8 @@ Testar o conhecimento em diversas áreas de aprendizagem de uma maneira mais div
 Através de um quiz, o jogador terá o objetivo de conseguir uma grande pontuação para chegar ao sucesso do jogo, mostrando suas habilidades em atividades aprendidas ao longo de sua vida.
 
 ## **Enredo:**
-Em um mundo repleto de aventuras, o garoto Albert passa por uma série de desafios em meio ao seu cotidiano, onde terá que usar toda sua inteligência para enfrentar os obstáculos no caminho rumo ao sucesso. Além de inúmeros questionários, o garoto deve tentar não entrar em meio aos males que o desviam a atenção (Redes sociais, festas, jogos). O principal objetivo é conseguir uma boa pontuação, através de repostas corretas do quizz e também absorvendo objetos que o deixa mais inteligente (livros, formulas matemática, cientistas).
+Em um mundo repleto de aventuras, o garoto Albert passa por uma série de desafios em meio ao seu cotidiano, onde terá que usar toda sua inteligência para enfrentar os obstáculos no caminho rumo ao sucesso. Além de inúmeros questionários, o garoto deve tentar não entrar em meio aos males que o desviam a atenção (Redes sociais, festas, jogos). O principal objetivo é conseguir uma boa pontuação, através de repostas corretas do quizz e também absorvendo objetos que o deixa mais inteligente (livros, formulas matemática, cientistas). 
+As redes sociais e outras tarefas rotineiras fazem com que Albert perca a atenção e o deixa com pontuação baixa, então deve-se tentar desviar de todos esses obstáculos.
 
 ## **Personagens:** 
 Garoto, objetos.
