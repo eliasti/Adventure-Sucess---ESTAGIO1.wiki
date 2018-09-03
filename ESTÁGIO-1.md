@@ -2,7 +2,7 @@
 Adventure Sucess.
 
 ## **Gênero:**
- Aventura. 
+ Aventura 
 
 ## **Público Alvo:**
 Adolescentes.
@@ -14,7 +14,7 @@ Testar o conhecimento em diversas áreas de aprendizagem de uma maneira mais div
 Através de um quiz, o jogador terá o objetivo de conseguir uma grande pontuação para chegar ao sucesso do jogo, mostrando suas habilidades em atividades aprendidas ao longo de sua vida.
 
 ## **Enredo:**
-Em um mundo repleto de aventura, um garoto passa por uma série de desafios em meio ao seu cotidiano, através de um quizz, na qual deve tentar não entrar em meio aos males que o desvia a atenção. O principal objetivo é conseguir uma boa pontuação, para ter sucesso em sua aventura.
+Em um mundo repleto de aventuras, o garoto Albert passa por uma série de desafios em meio ao seu cotidiano, onde terá que usar toda sua inteligência para enfrentar os obstáculos no caminho rumo ao sucesso. Além de inúmeros questionários, o garoto deve tentar não entrar em meio aos males que o desviam a atenção (Redes sociais, festas, jogos). O principal objetivo é conseguir uma boa pontuação, através de repostas corretas do quizz e também absorvendo objetos que o deixa mais inteligente (livros, formulas matemática, cientistas).
 
 ## **Personagens:** 
 Garoto, objetos.
