@@ -53,6 +53,16 @@ Se esbarrar em 4 obstáculos, GAME OVER!
 - Tocar nos obstáculos: -60 pontos,
 - Errar questão do quizz: -50 pontos.
 
+**## História do Usuário:**
+
+Eu como o Albert, preciso conseguir uma boa pontuação e chegar ao sucesso da aventura.
+Para isso devo desviar de todos os obstáculos que irão tentar me distrair e me fazer perder todos os pontos que consegui no decorrer das fases. 
+Com o uso dos botões “seta para cima” e “seta para baixo” desvio desses obstáculos.
+Quando os objetos representantes de disciplinas que aprendemos na escola aparecer, irei pega-las e assim pontuar ganhando maior nível de inteligência, podendo ainda testar meus conhecimentos nos quiz, que são representados por um símbolo com nome Quiz.
+Quando eu entrar no quiz irei escolher e clicar na alternativa que acho ser correta, se conseguir ganho uma boa pontuação, caso não, perco pontos que já havia ganho e minha energia irá diminuir. 
+Termino o jogo com sucesso se eu conseguir chegar ao final das fases “vivo” e com uma boa pontuação.
+
+
 ## **Final do Jogo:**
 
 - Finaliza com sucesso: obtendo uma boa pontuação,
