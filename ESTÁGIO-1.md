@@ -53,7 +53,7 @@ Se esbarrar em 4 obstáculos, GAME OVER!
 - Tocar nos obstáculos: -60 pontos,
 - Errar questão do quizz: -50 pontos.
 
-**## História do Usuário:**
+## **História do Usuário:**
 
 Eu como o Albert, preciso conseguir uma boa pontuação e chegar ao sucesso da aventura.
 Para isso devo desviar de todos os obstáculos que irão tentar me distrair e me fazer perder todos os pontos que consegui no decorrer das fases. 
